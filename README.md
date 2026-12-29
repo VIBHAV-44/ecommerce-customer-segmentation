@@ -1,42 +1,41 @@
-run no why did ustop and upload to github
-# E-commerce Customer Segmentation & Sales Analytics
-**Portfolio project | Python, Pandas, SQL, Power BI | Fresher-friendly**
+E-commerce Customer Segmentation and Sales Analysis
 
-## Business scenario
-An online retailer wants to understand customer value, repeat purchasing, category revenue, and customer experience. This project demonstrates a complete workflow using **clearly labeled synthetic demo data**.
+A practice project using Python (Pandas), SQL and Power BI planning.
 
-## Questions
-1. Which customer segments contribute the most revenue?
-2. What is the repeat-customer rate?
-3. Which categories generate the most revenue?
-4. How does review score vary with delivery time?
-5. Which customers are high-value, loyal, new, or at-risk under the project's RFM rules?
+Data: synthetic (made-up) demo data, not real customers.
 
-## Contents
-- `data/`: synthetic CSVs for immediate practice (not real customer data)
-- `python/`: data validation, KPI analysis, RFM segmentation
-- `sql/`: SQLite-compatible business queries
-- `powerbi/`: dashboard plan and DAX measures
-- `reports/`: walkthrough and findings template
+Questions
+Which customer groups bring the most revenue?
+How many customers buy more than once?
+Which product categories earn the most?
+What I did
+Checked that customer and order IDs are unique, and that quantities and prices are valid
+Kept only delivered orders for sales figures
+Grouped customers with RFM (recency, frequency, monetary value) in Python
+Wrote SQL queries for revenue, repeat customers, cities and payment types
+Results (delivered orders)
+Measure	Value
+Delivered orders	1,167
+Customers	335
+Revenue	858,314
+Customers who bought more than once	87%
+Average review score (all reviews)	3.92 out of 5
+High Value customers (82 of 335) gave 41% of revenue.
+At Risk customers (104) gave 16% of revenue.
+Books, Home and Sports were the top categories, each about 15% of revenue. The differences are small.
+Suggestions
+Keep High Value customers with loyalty offers.
+Send win-back offers to At Risk customers and measure the response.
+Limitations
 
-## Run in VS Code (Windows)
-1. Extract ZIP and open this project folder in VS Code.
-2. Terminal → New Terminal.
-3. Run:
-   ```powershell
-   py -m venv .venv
-   .\.venv\Scripts\activate
-   pip install -r requirements.txt
-   python python/run_analysis.py
-   ```
-   If `py` is unavailable, try `python`.
-4. Results are saved in `outputs/`.
+The data is synthetic, so these results do not describe real customer behaviour.
 
-## Data note
-Included CSVs are synthetic and designed to make the code runnable. For a real-data extension, download Olist Brazilian E-Commerce data from Kaggle and map its fields to this schema.
+How to run
+pip install -r requirements.txt
+python python/run_analysis.py
 
-## Power BI
-Import the four CSVs, follow `powerbi/Dashboard_Build_Guide.md`, create measures from `powerbi/DAX_Measures.dax`, and save your PBIX in `powerbi/`. A PBIX is not fabricated here; build it in Power BI Desktop.
+Results are saved in outputs/.
 
-## Resume integrity
-Run the analysis and use your actual output values. Describe this as a synthetic-data portfolio case study unless you replace the dataset and document that source.
+Next step
+
+Build the Power BI dashboard using powerbi/Dashboard_Build_Guide.md and add screenshots.
